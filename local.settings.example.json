@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "",
+    "AZURE_OPENAI_ENDPOINT": "https://<리소스이름>.openai.azure.com",
+    "AZURE_OPENAI_DEPLOYMENT": "gpt-6-luna",
+    "CLASS_CODES": "VIBE1212",
+    "ALLOWED_ORIGINS": "https://*.github.io,http://localhost:*,http://127.0.0.1:*"
+  }
+}

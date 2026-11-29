@@ -1,0 +1,12 @@
+{
+  "name": "flashcard-api",
+  "version": "1.0.0",
+  "description": "2회차 암기장 AI 카드 생성 API (Azure Functions + Azure OpenAI gpt-6-luna, 관리 ID)",
+  "main": "src/functions/*.js",
+  "scripts": { "start": "func start", "test": "node test/local-test.js" },
+  "dependencies": {
+    "@azure/functions": "^4.5.0",
+    "@azure/identity": "^4.5.0",
+    "openai": "^5.0.0"
+  }
+}
